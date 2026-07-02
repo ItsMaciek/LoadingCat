@@ -62,7 +62,7 @@ body {
   --color-3: rgba(255, 255, 255, 0.5);
   --color-4: rgba(255, 255, 255, 0.7);
   --size: 1px;
-  top: 100px;
+  top: 110px;
   left: 124px;
   position: absolute;
   font-size: calc(10 * var(--size));
