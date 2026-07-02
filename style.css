@@ -4,11 +4,17 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  overflow: hidden;
+  margin: 0;
   background-color: #131313;
   background-image:
     linear-gradient(to right, #1a1a1a 1px, transparent 1px),
     linear-gradient(to bottom, #1a1a1a 1px, transparent 1px);
   background-size: 24px 24px;
+  position: relative;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
 }
 .kolko {
   width: 10px;
@@ -43,6 +49,12 @@ body {
   top: -px;
   left: 4px;
   position: relative;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
 }
 .loading {
   --color-1: #ffffff;
@@ -150,5 +162,11 @@ body {
       -1.8em 1.8em 0 0em var(--color-3),
       -2.6em 0em 0 0em var(--color-4),
       -1.8em -1.8em 0 0em var(--color-1);
+  }
+}
+@media (max-width: 1579px) {
+  .pfp {
+    top: 0px !important;
+    left: 0px !important;
   }
 }
